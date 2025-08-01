@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .active {
+    background-color: #1abc9c;
+    border-radius: 5px;
+  }
+  .navlink {
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 8px;
+    display: inline-block;
+  }
+ 
+}
